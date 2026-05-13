@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "Load Time Tracker",
+  "version": "1.0",
+  "description": "Displays page load time and how you entered the site.",
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "css": ["style.css"],
+      "js": ["content.js"]
+    }
+  ]
+}
