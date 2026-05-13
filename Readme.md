@@ -13,24 +13,15 @@ A lightweight, highly efficient browser extension for Chromium-based browsers. T
 * **Non-Intrusive UI:** Displays a clean, floating popup in the bottom right corner of your screen.
 * **Auto-Dismiss:** The popup automatically disappears after 6 seconds so it doesn't clutter your browsing experience.
 
-## 📂 Project Structure
-
-\`\`\`text
-PageLoadTracker/
-├── manifest.json   # Extension configuration and permissions
-├── content.js      # Core logic for performance tracking and UI injection
-├── style.css       # Styling rules for the popup
-└── README.md       # Project documentation
-\`\`\`
 
 ## 🚀 How to Install (Developer Mode)
 
 Since this extension is not published on the Chrome Web Store, you will need to load it directly into your browser using Developer Mode.
 
 1. **Clone or Download** this repository to your local machine.
-   \`\`\`bash
+   ```bash
    git clone https://github.com/yourusername/PageLoadTracker.git
-   \`\`\`
+   ```
 2. Open your Chromium-based browser (Chrome, Edge, Brave, etc.).
 3. Navigate to the extensions page:
    * **Chrome:** Type `chrome://extensions/` in the URL bar.
@@ -51,12 +42,3 @@ Since this extension is not published on the Chrome Web Store, you will need to 
 * **Manifest V3:** Built using the latest, most secure extension architecture required by Google.
 * **Content Script:** Injects a script into every webpage (`<all_urls>`) that waits for the `window.load` event.
 * **Performance API:** Retrieves the `navigation` entry type to calculate `loadEventEnd`, ensuring high accuracy without slowing down the browser thread.
-
-## 🤝 Contributing
-
-Contributions, issues, and feature requests are welcome! 
-Feel free to check the [issues page](https://github.com/yourusername/PageLoadTracker/issues) if you want to contribute.
-
-## 📝 License
-
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
